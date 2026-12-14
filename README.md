@@ -40,13 +40,13 @@ Relevant coursework: Linear Algebra, Analytic Geometry, Systems Analysis, Databa
 
 ## Selected project
 
-### Russian Sign Language Alphabet Recognition
+### [Russian Sign Language Alphabet Recognition](https://github.com/wertina12/sign-language-recognition)
 
 Collaborative academic project with Anastasia: a webcam-based gesture recognition prototype using MediaPipe hand landmarks, a bidirectional LSTM and Random Forest baselines. The prepared dataset contains 3,847 sequences across 34 classes.
 
 **Python · PyTorch · OpenCV · MediaPipe · NumPy · scikit-learn**
 
-Source repository link will be added when the project is ready for public release.
+[Explore the source code and project documentation ↗](https://github.com/wertina12/sign-language-recognition)
 
 ## Research interests
 
